@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALARM3 | Autoserviss Rīgā - dizaina koncepts</title>
+  <meta name="description" content="ALARM3 autoservisa mājaslapas dizaina koncepts: diagnostika, autoelektrika, remonts un drošības sistēmas Rīgā.">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0c1b2c">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <link rel="icon" href="assets/images/official-car-mark.webp" type="image/webp">
+  <link rel="preload" href="assets/fonts/barlow-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-latin-ext-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/service-front.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pāriet uz saturu</a>
+
+  <header class="site-header" data-header>
+    <div class="header-inner shell">
+      <a class="brand" href="#top" aria-label="Express Auto Serviss Nr.1, sākums">
+        <img src="assets/images/official-wordmark.png" width="523" height="50" alt="Express Auto Serviss Nr.1">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Galvenā navigācija">
+        <a href="#pakalpojumi">Pakalpojumi</a>
+        <a href="#process">Kā tas notiek</a>
+        <a href="#kontakti">Kontakti</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="phone-link" href="tel:+37127042777" aria-label="Zvanīt ALARM3 uz 270 42 777">270 42 777</a>
+        <a class="button button-primary header-cta" href="#pieteikums">Pieteikt remontu</a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Atvērt izvēlni" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden inert data-mobile-menu>
+      <nav aria-label="Mobilā navigācija">
+        <a href="#pakalpojumi">Pakalpojumi</a>
+        <a href="#process">Kā tas notiek</a>
+        <a href="#kontakti">Kontakti</a>
+        <a href="tel:+37127042777">Zvanīt 270 42 777</a>
+        <a class="button button-primary" href="#pieteikums">Pieteikt remontu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Autoserviss Rīgā</p>
+          <h1 id="hero-title">Auto remonts bez liekas meklēšanas.</h1>
+          <p class="hero-lead">Diagnostika, autoelektrika, mehāniskais remonts un drošības sistēmas Brīvības ielā 403D.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#pieteikums">Pieteikt remontu</a>
+            <a class="button button-secondary" href="tel:+37127042777">Zvanīt 270 42 777</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-image-wrap">
+            <img src="assets/images/service-front.webp" width="1200" height="900" alt="Express Auto Serviss Nr.1 ieeja Brīvības ielā 403D, Rīgā" fetchpriority="high" decoding="sync">
+          </div>
+          <figcaption>
+            <span>Brīvības iela 403D</span>
+            <span>Rīga, LV-1024</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="service-entry section" id="pakalpojumi" aria-labelledby="services-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="services-title">Sāc ar to, kas noticis ar auto</h2>
+          <p>Izvēlies situāciju. Mēs parādīsim atbilstošos ALARM3 pakalpojumus.</p>
+        </div>
+
+        <div class="service-tabs" role="tablist" aria-label="Pakalpojumu situācijas">
+          <button id="tab-diagnostics" class="service-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-diagnostics" tabindex="0" data-tab="diagnostics">
+            <span>Deg brīdinājuma lampiņa</span>
+            <small>Diagnostika un pārbaude</small>
+          </button>
+          <button id="tab-electric" class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-electric" tabindex="-1" data-tab="electric">
+            <span>Elektrība vai iedarbināšana</span>
+            <small>Autoelektrika</small>
+          </button>
+          <button id="tab-repair" class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-repair" tabindex="-1" data-tab="repair">
+            <span>Vajadzīgs remonts vai apkope</span>
+            <small>Mehāniskie darbi</small>
+          </button>
+          <button id="tab-security" class="service-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-security" tabindex="-1" data-tab="security">
+            <span>Drošība un aprīkojums</span>
+            <small>Signalizācijas un audio</small>
+          </button>
+        </div>
+
+        <div class="service-panels">
+          <article class="service-panel" id="panel-diagnostics" role="tabpanel" aria-labelledby="tab-diagnostics" data-panel="diagnostics">
+            <div class="service-visual">
+              <img src="assets/images/diagnostics.webp" width="800" height="600" alt="Automašīnas diagnostikas aprīkojums pie atvērta motora pārsega" loading="lazy" decoding="async">
+            </div>
+            <div class="service-panel-copy">
+              <h3>Noskaidro problēmu pirms remonta</h3>
+              <p>Diagnostika palīdz saprast, ko pārbaudīt un par kādiem darbiem vienoties.</p>
+              <ul class="service-list">
+                <li>Auto diagnostika</li>
+                <li>Pirmspirkuma pārbaude</li>
+                <li>Ritošās daļas diagnostika</li>
+                <li>Savirzes regulēšana</li>
+              </ul>
+              <a class="text-link" href="#pieteikums">Aprakstīt problēmu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="service-panel" id="panel-electric" role="tabpanel" aria-labelledby="tab-electric" data-panel="electric" hidden>
+            <div class="service-visual">
+              <img src="assets/images/auto-electric.webp" width="800" height="600" alt="Auto elektriskās sistēmas pārbaude ar mērierīci" loading="lazy" decoding="async">
+            </div>
+            <div class="service-panel-copy">
+              <h3>Pārbaude, remonts un uzstādīšana</h3>
+              <p>Elektrības problēmas, iedarbināšana un aprīkojums vienā skaidrā pakalpojumu grupā.</p>
+              <ul class="service-list">
+                <li>Autoelektriķis</li>
+                <li>Startera un ģeneratora remonts</li>
+                <li>Akumulatora diagnostika</li>
+                <li>Lukturu regulēšana</li>
+              </ul>
+              <a class="text-link" href="#pieteikums">Aprakstīt problēmu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="service-panel" id="panel-repair" role="tabpanel" aria-labelledby="tab-repair" data-panel="repair" hidden>
+            <div class="service-visual">
+              <img src="assets/images/exhaust-repair.jpg" width="500" height="383" alt="Automašīnas izpūtēja sistēma uz pacēlāja" loading="lazy" decoding="async">
+            </div>
+            <div class="service-panel-copy">
+              <h3>Apkope un mehāniskie darbi</h3>
+              <p>Izvēlies darbu vai vienkārši apraksti simptomu. Precīzu apjomu saskaņo pirms remonta.</p>
+              <ul class="service-list">
+                <li>Dzinēja un ritošās daļas remonts</li>
+                <li>Eļļas maiņa</li>
+                <li>Izpūtēju remonts un metināšana</li>
+                <li>Riepu remonts un montāža</li>
+                <li>Kondicionieru remonts</li>
+              </ul>
+              <a class="text-link" href="#pieteikums">Aprakstīt problēmu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="service-panel" id="panel-security" role="tabpanel" aria-labelledby="tab-security" data-panel="security" hidden>
+            <div class="service-visual">
+              <img src="assets/images/security-system.webp" width="800" height="600" alt="Auto drošības sistēmas tālvadības pults pie automašīnas" loading="lazy" decoding="async">
+            </div>
+            <div class="service-panel-copy">
+              <h3>Drošība, audio un papildu aprīkojums</h3>
+              <p>Atsevišķa ieeja ALARM3 pakalpojumiem, kas nav parasts mehāniskais remonts.</p>
+              <ul class="service-list">
+                <li>Auto apsardzes sistēmas</li>
+                <li>Pretaizdzīšanas sistēmu uzstādīšana</li>
+                <li>Auto audio un video</li>
+                <li>Motora aizsargi</li>
+              </ul>
+              <a class="text-link" href="#pieteikums">Aprakstīt vajadzību <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="asset-note">Pakalpojumu ilustrācijas izmantotas no esošās ALARM3 mājaslapas.</p>
+      </div>
+    </section>
+
+    <section class="process section" id="process" aria-labelledby="process-title">
+      <div class="shell process-layout">
+        <div class="process-intro">
+          <h2 id="process-title">Mazāk minēšanas. Skaidrs nākamais solis.</h2>
+          <p>Esošajā ALARM3 procesā vizītes laiku, darbu apjomu un cenu precizē pirms remonta. Koncepts šo kārtību parāda uzreiz.</p>
+        </div>
+
+        <ol class="process-list">
+          <li>
+            <span class="process-index" aria-hidden="true">01</span>
+            <div>
+              <h3>Apraksti problēmu</h3>
+              <p>Izvēlies pakalpojumu vai īsi pasaki, ko pamani braukšanas laikā.</p>
+            </div>
+          </li>
+          <li>
+            <span class="process-index" aria-hidden="true">02</span>
+            <div>
+              <h3>Saskaņo laiku</h3>
+              <p>Zvani vai atstāj kontaktu, lai vienotos par servisa apmeklējumu.</p>
+            </div>
+          </li>
+          <li>
+            <span class="process-index" aria-hidden="true">03</span>
+            <div>
+              <h3>Apstiprini darbus</h3>
+              <p>Servisā precizē darbu apjomu, cenu un izpildes laiku.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="capability section" aria-labelledby="capability-title">
+      <div class="shell capability-grid">
+        <div class="capability-copy">
+          <h2 id="capability-title">Plašs serviss vienā adresē</h2>
+          <p>ALARM3 apvieno mehāniskos darbus ar diagnostiku, autoelektriku un drošības aprīkojumu.</p>
+          <ul class="check-list">
+            <li>Autoelektrika, signalizācijas un audio</li>
+            <li>Dzinējs, ritošā daļa, izpūtējs un riepas</li>
+            <li>Diagnostika, kondicionieri un lukturi</li>
+            <li>Iepriekšējs pieraksts internetā vai pa tālruni</li>
+          </ul>
+        </div>
+        <div class="capability-media">
+          <figure class="media-tall">
+            <img src="assets/images/auto-electric.webp" width="800" height="600" alt="Auto elektriskās sistēmas pārbaude" loading="lazy" decoding="async">
+          </figure>
+          <figure class="media-small">
+            <img src="assets/images/security-system.webp" width="800" height="600" alt="Auto drošības sistēmas tālvadība" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontakti" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="form-column" id="pieteikums">
+          <h2 id="contact-title">Piesaki remontu bez garas anketas</h2>
+          <p>Atstāj tikai informāciju, kas vajadzīga pirmajai sarunai.</p>
+
+          <form class="demo-form" data-demo-form novalidate>
+            <div class="form-field">
+              <label for="service">Kas vajadzīgs?</label>
+              <select id="service" name="service" required autocomplete="off">
+                <option value="">Izvēlies pakalpojumu</option>
+                <option value="diagnostics">Diagnostika vai pārbaude</option>
+                <option value="electric">Autoelektrika</option>
+                <option value="repair">Remonts vai apkope</option>
+                <option value="security">Drošība vai aprīkojums</option>
+                <option value="other">Nezinu, aprakstīšu problēmu</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field-wide">
+              <label for="problem">Kas noticis ar auto?</label>
+              <textarea id="problem" name="problem" rows="4" required minlength="8" placeholder="Piemēram: panelī iedegās brīdinājuma lampiņa"></textarea>
+            </div>
+
+            <div class="form-field">
+              <label for="name">Vārds</label>
+              <input id="name" name="name" type="text" required autocomplete="name" placeholder="Jūsu vārds">
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Tālrunis</label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+371 2XXXXXXX">
+            </div>
+
+            <div class="form-submit form-field-wide">
+              <button class="button button-primary" type="submit">Parādīt nākamo soli</button>
+              <p class="form-disclaimer">Demonstrācijas forma. Dati netiek nosūtīti vai saglabāti.</p>
+            </div>
+
+            <div class="form-status form-field-wide" role="status" aria-live="polite" hidden data-form-status>
+              <strong>Koncepts parāda skaidru apstiprinājumu.</strong>
+              <span>Šī ir demonstrācija, tāpēc pieteikums netika nosūtīts.</span>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="ALARM3 kontaktinformācija">
+          <img class="contact-mark" src="assets/images/official-car-mark.webp" width="203" height="140" alt="" loading="lazy" decoding="async">
+          <h3>Express Auto Serviss Nr.1</h3>
+          <address>
+            <a href="https://waze.com/ul/hud1hpqygm" target="_blank" rel="noopener noreferrer">Brīvības iela 403D<br>Rīga, LV-1024</a>
+          </address>
+          <dl class="contact-list">
+            <div>
+              <dt>Tālrunis</dt>
+              <dd><a href="tel:+37127042777">+371 270 42 777</a></dd>
+            </div>
+            <div>
+              <dt>E-pasts</dt>
+              <dd><a href="mailto:alarm3@inbox.lv">alarm3@inbox.lv</a></dd>
+            </div>
+          </dl>
+          <div class="contact-links">
+            <a href="https://waze.com/ul/hud1hpqygm" target="_blank" rel="noopener noreferrer">Atvērt Waze</a>
+            <a href="https://wa.me/37129195847" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://www.facebook.com/Autoserviss.Plus" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/images/official-wordmark.png" width="523" height="50" alt="Express Auto Serviss Nr.1" loading="lazy" decoding="async">
+        <p>SIA “CAR ALARM SYSTEM”<br>Reģ. Nr. LV40003943902</p>
+      </div>
+      <div class="footer-meta">
+        <p>Dizaina koncepts. Nav ALARM3 oficiālā jaunā vietne.</p>
+        <button class="footer-link" type="button" data-dialog-open>Par demonstrāciju</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-actions" aria-label="Ātrās darbības">
+    <a href="tel:+37127042777">Zvanīt</a>
+    <a href="#pieteikums">Pieteikt remontu</a>
+  </div>
+
+  <dialog class="info-dialog" data-dialog aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Aizvērt" data-dialog-close>×</button>
+      <h2 id="dialog-title">Par šo demonstrāciju</h2>
+      <p>Šī ir neindeksējama dizaina demonstrācija. Forma datus nenosūta un nesaglabā.</p>
+      <p>Produkcijas vietnei būs vajadzīga atsevišķa privātuma politika, sīkdatņu izvērtējums un droša servera integrācija.</p>
+    </div>
+  </dialog>
+</body>
+</html>
