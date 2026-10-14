@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ALARM3 | Autoserviss Rīgā - dizaina koncepts</title>
-  <meta name="description" content="ALARM3 autoservisa mājaslapas dizaina koncepts: diagnostika, autoelektrika, remonts un drošības sistēmas Rīgā.">
+  <title>ALARM3 | Autoserviss Rīgā</title>
+  <meta name="description" content="ALARM3 autoserviss Rīgā: diagnostika, autoelektrika, remonts un drošības sistēmas.">
   <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#0c1b2c">
@@ -14,6 +14,7 @@
   <link rel="preload" href="assets/fonts/barlow-latin-ext-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/images/service-front.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <script src="form.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -174,7 +175,6 @@
             </div>
           </article>
         </div>
-        <p class="asset-note">Pakalpojumu ilustrācijas izmantotas no esošās ALARM3 mājaslapas.</p>
       </div>
     </section>
 
@@ -182,7 +182,7 @@
       <div class="shell process-layout">
         <div class="process-intro">
           <h2 id="process-title">Mazāk minēšanas. Skaidrs nākamais solis.</h2>
-          <p>Esošajā ALARM3 procesā vizītes laiku, darbu apjomu un cenu precizē pirms remonta. Koncepts šo kārtību parāda uzreiz.</p>
+          <p>Vizītes laiku, darbu apjomu un cenu precizējam pirms remonta.</p>
         </div>
 
         <ol class="process-list">
@@ -240,7 +240,7 @@
           <h2 id="contact-title">Piesaki remontu bez garas anketas</h2>
           <p>Atstāj tikai informāciju, kas vajadzīga pirmajai sarunai.</p>
 
-          <form class="demo-form" data-demo-form novalidate>
+          <form class="demo-form" novalidate data-mailto="alarm3@inbox.lv" data-mail-subject="Pieteikums remontam no ALARM3 mājaslapas" data-err-required="Lūdzu, aizpildiet šo lauku." data-err-phone="Lūdzu, ievadiet pilnu tālruņa numuru." data-err-short="Lūdzu, aprakstiet problēmu nedaudz plašāk." data-err-color="#c62828" data-mail-ok="Atveram e-pasta programmu ar sagatavotu ziņojumu. Nosūtiet to, lai mēs saņemtu pieteikumu. Ja programma neatvērās, zvaniet +371 270 42 777 vai rakstiet uz alarm3@inbox.lv.">
             <div class="form-field">
               <label for="service">Kas vajadzīgs?</label>
               <select id="service" name="service" required autocomplete="off">
@@ -269,13 +269,13 @@
             </div>
 
             <div class="form-submit form-field-wide">
-              <button class="button button-primary" type="submit">Parādīt nākamo soli</button>
-              <p class="form-disclaimer">Demonstrācijas forma. Dati netiek nosūtīti vai saglabāti.</p>
+              <button class="button button-primary" type="submit">Pieteikt remontu</button>
+              <p class="form-disclaimer">Pēc formas aizpildīšanas atvērsies e-pasta programma ar sagatavotu ziņojumu. Lai nosūtītu pieteikumu, nosūtiet šo e-pastu.</p>
             </div>
 
-            <div class="form-status form-field-wide" role="status" aria-live="polite" hidden data-form-status>
-              <strong>Koncepts parāda skaidru apstiprinājumu.</strong>
-              <span>Šī ir demonstrācija, tāpēc pieteikums netika nosūtīts.</span>
+            <div class="form-status form-field-wide" role="status" aria-live="polite" hidden>
+              <strong>Pieteikums sagatavots e-pastā.</strong>
+              <span data-mail-status></span>
             </div>
           </form>
         </div>
@@ -312,10 +312,6 @@
         <img class="footer-logo" src="assets/images/official-wordmark.png" width="523" height="50" alt="Express Auto Serviss Nr.1" loading="lazy" decoding="async">
         <p>SIA “CAR ALARM SYSTEM”<br>Reģ. Nr. LV40003943902</p>
       </div>
-      <div class="footer-meta">
-        <p>Dizaina koncepts. Nav ALARM3 oficiālā jaunā vietne.</p>
-        <button class="footer-link" type="button" data-dialog-open>Par demonstrāciju</button>
-      </div>
     </div>
   </footer>
 
@@ -323,14 +319,5 @@
     <a href="tel:+37127042777">Zvanīt</a>
     <a href="#pieteikums">Pieteikt remontu</a>
   </div>
-
-  <dialog class="info-dialog" data-dialog aria-labelledby="dialog-title">
-    <div class="dialog-inner">
-      <button class="dialog-close" type="button" aria-label="Aizvērt" data-dialog-close>×</button>
-      <h2 id="dialog-title">Par šo demonstrāciju</h2>
-      <p>Šī ir neindeksējama dizaina demonstrācija. Forma datus nenosūta un nesaglabā.</p>
-      <p>Produkcijas vietnei būs vajadzīga atsevišķa privātuma politika, sīkdatņu izvērtējums un droša servera integrācija.</p>
-    </div>
-  </dialog>
 </body>
 </html>

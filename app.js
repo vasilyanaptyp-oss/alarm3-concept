@@ -103,28 +103,3 @@ tabs.forEach((tab, index) => {
   });
 });
 
-const demoForm = document.querySelector("[data-demo-form]");
-const formStatus = document.querySelector("[data-form-status]");
-
-demoForm?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!demoForm.checkValidity()) {
-    demoForm.reportValidity();
-    return;
-  }
-  if (formStatus) {
-    formStatus.hidden = false;
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    formStatus.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
-  }
-});
-
-const infoDialog = document.querySelector("[data-dialog]");
-const dialogOpen = document.querySelector("[data-dialog-open]");
-const dialogClose = document.querySelector("[data-dialog-close]");
-
-dialogOpen?.addEventListener("click", () => infoDialog?.showModal());
-dialogClose?.addEventListener("click", () => infoDialog?.close());
-infoDialog?.addEventListener("click", (event) => {
-  if (event.target === infoDialog) infoDialog.close();
-});
